@@ -488,6 +488,11 @@ export function createApp({
         "/asientos-demo.html": ["asientos-demo.html", "text/html; charset=utf-8"],
         "/asientos-demo.css": ["asientos-demo.css", "text/css; charset=utf-8"],
         "/asientos-demo.js": ["asientos-demo.js", "text/javascript; charset=utf-8"],
+        "/favicon.ico": ["favicon.ico", "image/x-icon"],
+        "/brand/shaky-icon-32-v1.png": ["brand/shaky-icon-32-v1.png", "image/png"],
+        "/brand/shaky-icon-48-v1.png": ["brand/shaky-icon-48-v1.png", "image/png"],
+        "/brand/shaky-icon-180-v1.png": ["brand/shaky-icon-180-v1.png", "image/png"],
+        "/brand/shaky-icon-512-v1.png": ["brand/shaky-icon-512-v1.png", "image/png"],
         "/brand/sharkpass-official.png": ["brand/sharkpass-official.png", "image/png"],
         "/brand/sharkpass-logo.svg": [
           "brand/sharkpass-logo.svg",
